@@ -1,0 +1,35 @@
+/* app.component.css */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #0078d4; /* Typical .NET/Azure Blue */
+  color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* Styles the link for the page the user is currently on */
+.active {
+  border-bottom: 2px solid white;
+  padding-bottom: 4px;
+}
+
+.content-area {
+  padding: 20px;
+}
